@@ -1,0 +1,7 @@
+services:
+  resume2pdf:
+    build: .
+    platform: linux/amd64
+    volumes:
+      - .:/data
+    command: --pdf-engine=xelatex --wrap=preserve -o resume.pdf resume.md
